@@ -45,7 +45,7 @@ renderClouds:"true"
 resourcePacks:["file/Lopy-Create-Pipez.zip","file/Icon Journey 1.1.zip","file/JourneyMap Extended Mob Icons v2.0.zip","file/updated_aquaculture-1.1.zip","file/MobCrates_1.20.1_v1.zip","file/JadeStardewValleyTheme.zip","file/Stardew_plaques v1.0.zip","file/CreateSophisticatedBackpacks.zip","file/Fairy Wings Elytra.zip"]
 incompatibleResourcePacks:["file/Lopy-Create-Pipez.zip","file/Icon Journey 1.1.zip","file/JourneyMap Extended Mob Icons v2.0.zip","file/updated_aquaculture-1.1.zip","file/CreateSophisticatedBackpacks.zip","file/Create Simple Storage 2.1.zip","file/Fairy Wings Elytra.zip"]
 lastServer:
-lang:en_us
+lang:ko_kr
 soundDevice:""
 chatVisibility:0
 chatOpacity:1.0
@@ -343,8 +343,8 @@ key_supplementaries.keybind.quiver:key.keyboard.v:NONE
 key_key.refinedstorageaddons.openWirelessCraftingGrid:key.keyboard.g:CONTROL
 key_key.createrailwaysnavigator.route_overlay_options:key.keyboard.r:NONE
 key_key.observable.profile:key.keyboard.unknown:NONE
-soundCategory_master:0.5077262693156732
-soundCategory_music:0.14084507042253522
+soundCategory_master:0.3
+soundCategory_music:0.0
 soundCategory_record:1.0
 soundCategory_weather:1.0
 soundCategory_block:1.0
